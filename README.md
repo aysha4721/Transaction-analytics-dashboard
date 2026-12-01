@@ -59,7 +59,8 @@ Provides an overview of product performance and related transaction information.
 
 ## Key Findings
 
-- **Transaction Completion Rate:** A total of 980 transactions were recorded, of which only 48% were completed. The remaining transactions were either failed or pending.
+
+- **Transaction Rates:** A total of 980 transactions were recorded, of which only 48% were completed, 32.76% pending and 19% were failed transactions.
 - **Payment Method Preferences:** PayPal and credit card were the most preferred payment methods compared to cash.
 
 ## Dashboard
