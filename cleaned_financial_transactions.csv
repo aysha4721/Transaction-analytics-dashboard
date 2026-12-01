@@ -1,0 +1,981 @@
+Transaction_ID,Transaction_Date,Customer_ID,Quantity,Price,Payment_Method,Transaction_Status,Products,Total Sales
+T0007,26-Jul-22,C1313,10,525.38,Credit Card,Completed,Laptop,5253.8
+T0012,26-Jul-22,C2912,608,525.38,PayPal,Completed,Tablet,319431.04
+T0016,26-Jul-22,C2837,3,525.38,Credit Card,Pending,Laptop,1576.14
+T0020,26-Jul-22,C1924,6,525.38,PayPal,Pending,Headphones,3152.28
+T0022,26-Jul-22,C3883,9,525.38,Credit Card,Completed,Smartphone,4728.42
+T0039,26-Jul-22,C4687,9,525.38,PayPal,Completed,Tablet,4728.42
+T0040,26-Jul-22,C3328,7,525.38,PayPal,Failed,Headphones,3677.66
+T0043,26-Jul-22,C4046,10,525.38,Cash,Pending,Smartphone,5253.8
+T0044,26-Jul-22,C246,10,525.38,Cash,Completed,Smartphone,5253.8
+T0047,26-Jul-22,C2200,8,525.38,Cash,Completed,Laptop,4203.04
+T0054,26-Jul-22,C642,4,525.38,Credit Card,Completed,Tablet,2101.52
+T0057,26-Jul-22,C627,863,525.38,Credit Card,Pending,Laptop,453402.94
+T0062,26-Jul-22,C3832,2,525.38,PayPal,Pending,Laptop,1050.76
+T0064,26-Jul-22,C4415,587,525.38,Cash,Completed,Tablet,308398.06
+T0067,26-Jul-22,C981,769,525.38,Cash,Failed,Tablet,404017.22
+T0072,26-Jul-22,C899,3,525.38,Credit Card,Failed,Headphones,1576.14
+T0077,26-Jul-22,C3280,8,525.38,Cash,Pending,Smartphone,4203.04
+T0078,26-Jul-22,C1586,4,525.38,Credit Card,Completed,Smartphone,2101.52
+T0085,26-Jul-22,C4399,216,525.38,Cash,Pending,Tablet,113482.08
+T0089,26-Jul-22,C4555,709,525.38,PayPal,Completed,Headphones,372494.42
+T0092,26-Jul-22,C3389,10,525.38,PayPal,Completed,Smartphone,5253.8
+T0094,26-Jul-22,C2314,733,525.38,PayPal,Completed,Headphones,385103.54
+T0097,26-Jul-22,C2670,514,525.38,Cash,Pending,Smartphone,270045.32
+T0105,26-Jul-22,C4377,9,525.38,Credit Card,Pending,Laptop,4728.42
+T0111,26-Jul-22,C4669,889,525.38,Credit Card,Failed,Coffee Machine,467062.82
+T0119,26-Jul-22,C4517,10,525.38,Credit Card,Failed,Laptop,5253.8
+T0121,26-Jul-22,C4087,903,525.38,Credit Card,Completed,Tablet,474418.14
+T0127,26-Jul-22,C2165,3,525.38,PayPal,Failed,Headphones,1576.14
+T0128,26-Jul-22,C2883,3,525.38,PayPal,Completed,Tablet,1576.14
+T0134,26-Jul-22,C1514,1,525.38,Cash,Completed,Coffee Machine,525.38
+T0138,26-Jul-22,C2349,199,525.38,Cash,Completed,Laptop,104550.62
+T0139,26-Jul-22,C2703,2,525.38,PayPal,Failed,Tablet,1050.76
+T0140,26-Jul-22,C2027,10,525.38,PayPal,Pending,Coffee Machine,5253.8
+T0158,26-Jul-22,C4975,661,525.38,Credit Card,Completed,Headphones,347276.18
+T0159,26-Jul-22,C2913,571,525.38,Cash,Pending,Headphones,299991.98
+T0160,26-Jul-22,C1618,9,525.38,Credit Card,Completed,Laptop,4728.42
+T0171,26-Jul-22,C506,202,525.38,Credit Card,Completed,Tablet,106126.76
+T0174,26-Jul-22,C3227,3,525.38,PayPal,Completed,Laptop,1576.14
+T0176,26-Jul-22,C2863,9,525.38,Cash,Completed,Coffee Machine,4728.42
+T0178,26-Jul-22,C233,3,525.38,Credit Card,Completed,Smartphone,1576.14
+T0180,26-Jul-22,C3357,4,525.38,Credit Card,Completed,Tablet,2101.52
+T0183,26-Jul-22,C3985,3,525.38,PayPal,Completed,Smartphone,1576.14
+T0190,26-Jul-22,C2023,7,525.38,PayPal,Pending,Headphones,3677.66
+T0192,26-Jul-22,C2741,3,525.38,PayPal,Completed,Laptop,1576.14
+T0205,26-Jul-22,C3948,10,525.38,Credit Card,Failed,Coffee Machine,5253.8
+T0206,26-Jul-22,C3530,299,525.38,Credit Card,Completed,Smartphone,157088.62
+T0216,26-Jul-22,C2023,10,525.38,Credit Card,Pending,Headphones,5253.8
+T0218,26-Jul-22,C4793,536,525.38,Credit Card,Failed,Headphones,281603.68
+T0223,26-Jul-22,C3915,789,525.38,PayPal,Pending,Coffee Machine,414524.82
+T0226,26-Jul-22,C3261,3,525.38,Credit Card,Pending,Smartphone,1576.14
+T0233,26-Jul-22,C3774,455,525.38,PayPal,Pending,Tablet,239047.9
+T0236,26-Jul-22,C606,201,525.38,Credit Card,Pending,Smartphone,105601.38
+T0240,26-Jul-22,C1171,9,525.38,PayPal,Completed,Laptop,4728.42
+T0249,26-Jul-22,C2942,1,525.38,PayPal,Completed,Tablet,525.38
+T0258,26-Jul-22,C1902,358,525.38,PayPal,Pending,Headphones,188086.04
+T0262,26-Jul-22,C511,321,525.38,PayPal,Completed,Headphones,168646.98
+T0270,26-Jul-22,C179,126,525.38,Credit Card,Failed,Coffee Machine,66197.88
+T0271,26-Jul-22,C2542,331,525.38,PayPal,Completed,Headphones,173900.78
+T0272,26-Jul-22,C163,9,525.38,Credit Card,Failed,Tablet,4728.42
+T0277,26-Jul-22,C4633,10,525.38,Credit Card,Pending,Headphones,5253.8
+T0280,26-Jul-22,C4545,9,525.38,Credit Card,Completed,Laptop,4728.42
+T0281,26-Jul-22,C1045,10,525.38,Cash,Failed,Laptop,5253.8
+T0286,26-Jul-22,C706,303,525.38,PayPal,Completed,Smartphone,159190.14
+T0287,26-Jul-22,C3933,8,525.38,Cash,Completed,Tablet,4203.04
+T0289,26-Jul-22,C4069,355,525.38,Credit Card,Pending,Smartphone,186509.9
+T0291,26-Jul-22,C2928,1,525.38,PayPal,Completed,Smartphone,525.38
+T0300,26-Jul-22,C1998,2,525.38,PayPal,Pending,Coffee Machine,1050.76
+T0301,26-Jul-22,C457,3,525.38,PayPal,Pending,Laptop,1576.14
+T0309,26-Jul-22,C2016,705,525.38,Cash,Completed,Smartphone,370392.9
+T0312,26-Jul-22,C1744,6,525.38,PayPal,Completed,Headphones,3152.28
+T0318,26-Jul-22,C1946,307,525.38,Credit Card,Completed,Smartphone,161291.66
+T0322,26-Jul-22,C334,615,525.38,PayPal,Completed,Headphones,323108.7
+T0331,26-Jul-22,C2872,184,525.38,PayPal,Failed,Tablet,96669.92
+T0332,26-Jul-22,C4331,3,525.38,Credit Card,Completed,Laptop,1576.14
+T0336,26-Jul-22,C2458,10,525.38,PayPal,Completed,Coffee Machine,5253.8
+T0343,26-Jul-22,C1523,3,525.38,Credit Card,Pending,Laptop,1576.14
+T0345,26-Jul-22,C3682,2,525.38,Credit Card,Pending,Coffee Machine,1050.76
+T0350,26-Jul-22,C708,7,525.38,Credit Card,Completed,Laptop,3677.66
+T0354,26-Jul-22,C1701,1,525.38,Cash,Completed,Smartphone,525.38
+T0357,26-Jul-22,C2689,8,525.38,Credit Card,Pending,Headphones,4203.04
+T0361,26-Jul-22,C1884,3,525.38,Credit Card,Completed,Tablet,1576.14
+T0363,26-Jul-22,C3517,485,525.38,Credit Card,Pending,Tablet,254809.3
+T0366,26-Jul-22,C162,2,525.38,PayPal,Completed,Headphones,1050.76
+T0367,26-Jul-22,C1138,571,525.38,PayPal,Completed,Laptop,299991.98
+T0380,26-Jul-22,C2109,8,525.38,Cash,Pending,Tablet,4203.04
+T0384,26-Jul-22,C4847,8,525.38,Cash,Completed,Headphones,4203.04
+T0388,26-Jul-22,C2768,135,525.38,Credit Card,Completed,Tablet,70926.3
+T0392,26-Jul-22,C4055,656,525.38,PayPal,Completed,Coffee Machine,344649.28
+T0402,26-Jul-22,C2023,1,525.38,Cash,Pending,Smartphone,525.38
+T0405,26-Jul-22,C2105,779,525.38,Credit Card,Pending,Coffee Machine,409271.02
+T0412,26-Jul-22,C1603,3,525.38,PayPal,Completed,Smartphone,1576.14
+T0416,26-Jul-22,C3152,511,525.38,Cash,Completed,Smartphone,268469.18
+T0422,26-Jul-22,C432,4,525.38,Credit Card,Pending,Smartphone,2101.52
+T0433,26-Jul-22,C052,5,525.38,Credit Card,Failed,Laptop,2626.9
+T0435,26-Jul-22,C2659,10,525.38,PayPal,Pending,Smartphone,5253.8
+T0438,26-Jul-22,C1459,1,525.38,PayPal,Completed,Laptop,525.38
+T0440,26-Jul-22,C1620,9,525.38,PayPal,Completed,Laptop,4728.42
+T0447,26-Jul-22,C1546,3,525.38,Credit Card,Completed,Tablet,1576.14
+T0454,26-Jul-22,C2570,2,525.38,Credit Card,Completed,Tablet,1050.76
+T0455,26-Jul-22,C799,2,525.38,Credit Card,Completed,Smartphone,1050.76
+T0457,26-Jul-22,C038,153,525.38,Credit Card,Failed,Headphones,80383.14
+T0461,26-Jul-22,C3123,6,525.38,Credit Card,Pending,Smartphone,3152.28
+T0463,26-Jul-22,C4563,820,525.38,Credit Card,Completed,Tablet,430811.6
+T0467,26-Jul-22,C3748,9,525.38,PayPal,Completed,Coffee Machine,4728.42
+T0470,26-Jul-22,C4133,488,525.38,PayPal,Failed,Headphones,256385.44
+T0471,26-Jul-22,C3246,8,525.38,Credit Card,Completed,Smartphone,4203.04
+T0472,26-Jul-22,C2034,8,525.38,PayPal,Completed,Laptop,4203.04
+T0477,26-Jul-22,C3347,2,525.38,Credit Card,Completed,Headphones,1050.76
+T0487,26-Jul-22,C4321,5,525.38,Credit Card,Completed,Smartphone,2626.9
+T0490,26-Jul-22,C1917,7,525.38,Credit Card,Pending,Headphones,3677.66
+T0494,26-Jul-22,C2023,733,525.38,Credit Card,Pending,Laptop,385103.54
+T0495,26-Jul-22,C3530,929,525.38,Cash,Pending,Laptop,488078.02
+T0503,26-Jul-22,C4352,6,525.38,PayPal,Completed,Tablet,3152.28
+T0505,26-Jul-22,C1114,702,525.38,Credit Card,Pending,Laptop,368816.76
+T0511,26-Jul-22,C4419,8,525.38,Credit Card,Completed,Coffee Machine,4203.04
+T0512,26-Jul-22,C2148,3,525.38,Cash,Failed,Headphones,1576.14
+T0514,26-Jul-22,C2850,8,525.38,PayPal,Pending,Headphones,4203.04
+T0522,26-Jul-22,C274,421,525.38,Credit Card,Pending,Headphones,221184.98
+T0538,26-Jul-22,C2799,6,525.38,Credit Card,Completed,Coffee Machine,3152.28
+T0539,26-Jul-22,C4347,7,525.38,PayPal,Completed,Headphones,3677.66
+T0541,26-Jul-22,C3293,1,525.38,Credit Card,Pending,Tablet,525.38
+T0552,26-Jul-22,C4861,10,525.38,Credit Card,Pending,Headphones,5253.8
+T0553,26-Jul-22,C4337,8,525.38,Cash,Completed,Headphones,4203.04
+T0554,26-Jul-22,C1454,9,525.38,PayPal,Failed,Laptop,4728.42
+T0556,26-Jul-22,C419,9,525.38,PayPal,Completed,Coffee Machine,4728.42
+T0558,26-Jul-22,C3593,7,525.38,PayPal,Pending,Laptop,3677.66
+T0559,26-Jul-22,C3570,950,525.38,PayPal,Pending,Smartphone,499111
+T0564,26-Jul-22,C1719,5,525.38,Cash,Pending,Headphones,2626.9
+T0570,26-Jul-22,C4370,5,525.38,PayPal,Pending,Coffee Machine,2626.9
+T0575,26-Jul-22,C4483,9,525.38,PayPal,Pending,Laptop,4728.42
+T0584,26-Jul-22,C4696,1,525.38,Credit Card,Pending,Coffee Machine,525.38
+T0585,26-Jul-22,C4317,306,525.38,PayPal,Completed,Laptop,160766.28
+T0586,26-Jul-22,C213,10,525.38,Cash,Completed,Smartphone,5253.8
+T0591,26-Jul-22,C1385,279,525.38,PayPal,Completed,Laptop,146581.02
+T0597,26-Jul-22,C2006,332,525.38,Credit Card,Failed,Coffee Machine,174426.16
+T0599,26-Jul-22,C1016,10,525.38,Credit Card,Completed,Headphones,5253.8
+T0600,26-Jul-22,C3303,744,525.38,Credit Card,Completed,Tablet,390882.72
+T0602,26-Jul-22,C2130,3,525.38,PayPal,Pending,Smartphone,1576.14
+T0606,26-Jul-22,C1394,3,525.38,Cash,Completed,Coffee Machine,1576.14
+T0608,26-Jul-22,C1157,7,525.38,PayPal,Pending,Coffee Machine,3677.66
+T0611,26-Jul-22,C1971,582,525.38,Credit Card,Failed,Headphones,305771.16
+T0620,26-Jul-22,C3420,7,525.38,Credit Card,Pending,Laptop,3677.66
+T0625,26-Jul-22,C1442,8,525.38,PayPal,Completed,Headphones,4203.04
+T0634,26-Jul-22,C4719,826,525.38,Credit Card,Failed,Laptop,433963.88
+T0640,26-Jul-22,C3065,872,525.38,PayPal,Pending,Tablet,458131.36
+T0645,26-Jul-22,C4324,10,525.38,Credit Card,Completed,Coffee Machine,5253.8
+T0648,26-Jul-22,C904,240,525.38,Credit Card,Failed,Laptop,126091.2
+T0649,26-Jul-22,C4739,1,525.38,PayPal,Completed,Laptop,525.38
+T0652,26-Jul-22,C1585,3,525.38,Credit Card,Completed,Smartphone,1576.14
+T0657,26-Jul-22,C3153,123,525.38,PayPal,Pending,Coffee Machine,64621.74
+T0663,26-Jul-22,C4172,832,525.38,Credit Card,Pending,Coffee Machine,437116.16
+T0666,26-Jul-22,C561,3,525.38,Credit Card,Completed,Laptop,1576.14
+T0674,26-Jul-22,C1771,213,525.38,Credit Card,Completed,Smartphone,111905.94
+T0680,26-Jul-22,C2628,868,525.38,PayPal,Failed,Coffee Machine,456029.84
+T0690,26-Jul-22,C4765,6,525.38,PayPal,Completed,Headphones,3152.28
+T0696,26-Jul-22,C4540,8,525.38,PayPal,Failed,Headphones,4203.04
+T0705,26-Jul-22,C703,927,525.38,Credit Card,Pending,Tablet,487027.26
+T0706,26-Jul-22,C679,10,525.38,Credit Card,Completed,Headphones,5253.8
+T0707,26-Jul-22,C2987,5,525.38,Credit Card,Completed,Laptop,2626.9
+T0714,26-Jul-22,C1398,5,525.38,Cash,Completed,Coffee Machine,2626.9
+T0715,26-Jul-22,C2122,816,525.38,PayPal,Completed,Smartphone,428710.08
+T0720,26-Jul-22,C1265,350,525.38,PayPal,Completed,Coffee Machine,183883
+T0724,26-Jul-22,C1435,231,525.38,Cash,Pending,Headphones,121362.78
+T0725,26-Jul-22,C4360,513,525.38,Credit Card,Failed,Tablet,269519.94
+T0731,26-Jul-22,C1821,7,525.38,Credit Card,Failed,Smartphone,3677.66
+T0733,26-Jul-22,C2720,8,525.38,Cash,Pending,Coffee Machine,4203.04
+T0748,26-Jul-22,C1267,3,525.38,Credit Card,Failed,Tablet,1576.14
+T0752,26-Jul-22,C486,2,525.38,PayPal,Completed,Smartphone,1050.76
+T0761,26-Jul-22,C2203,8,525.38,Credit Card,Completed,Laptop,4203.04
+T0764,26-Jul-22,C3968,9,525.38,PayPal,Failed,Coffee Machine,4728.42
+T0769,26-Jul-22,C2289,10,525.38,PayPal,Completed,Headphones,5253.8
+T0772,26-Jul-22,C3176,931,525.38,Cash,Completed,Coffee Machine,489128.78
+T0774,26-Jul-22,C066,4,525.38,Credit Card,Pending,Smartphone,2101.52
+T0776,26-Jul-22,C2023,3,525.38,PayPal,Pending,Headphones,1576.14
+T0782,26-Jul-22,C4022,2,525.38,PayPal,Completed,Coffee Machine,1050.76
+T0783,26-Jul-22,C4134,258,525.38,Credit Card,Pending,Headphones,135548.04
+T0784,26-Jul-22,C2996,9,525.38,Credit Card,Failed,Coffee Machine,4728.42
+T0794,26-Jul-22,C2459,4,525.38,Cash,Pending,Tablet,2101.52
+T0795,26-Jul-22,C2947,8,525.38,Credit Card,Completed,Headphones,4203.04
+T0805,26-Jul-22,C146,8,525.38,PayPal,Completed,Coffee Machine,4203.04
+T0811,26-Jul-22,C927,875,525.38,PayPal,Failed,Coffee Machine,459707.5
+T0818,26-Jul-22,C1992,5,525.38,Credit Card,Completed,Coffee Machine,2626.9
+T0833,26-Jul-22,C540,717,525.38,Credit Card,Completed,Headphones,376697.46
+T0835,26-Jul-22,C094,10,525.38,PayPal,Failed,Laptop,5253.8
+T0848,26-Jul-22,C2023,7,525.38,Credit Card,Completed,Laptop,3677.66
+T0850,26-Jul-22,C4927,5,525.38,PayPal,Pending,Smartphone,2626.9
+T0852,26-Jul-22,C3514,362,525.38,PayPal,Completed,Tablet,190187.56
+T0853,26-Jul-22,C3259,8,525.38,PayPal,Failed,Tablet,4203.04
+T0854,26-Jul-22,C3418,3,525.38,PayPal,Completed,Smartphone,1576.14
+T0855,26-Jul-22,C1100,8,525.38,PayPal,Pending,Tablet,4203.04
+T0857,26-Jul-22,C2080,3,525.38,PayPal,Pending,Tablet,1576.14
+T0860,26-Jul-22,C4634,584,525.38,PayPal,Completed,Tablet,306821.92
+T0862,26-Jul-22,C322,487,525.38,Credit Card,Completed,Coffee Machine,255860.06
+T0863,26-Jul-22,C1801,390,525.38,PayPal,Failed,Smartphone,204898.2
+T0871,26-Jul-22,C2773,8,525.38,PayPal,Completed,Tablet,4203.04
+T0875,26-Jul-22,C118,9,525.38,PayPal,Pending,Tablet,4728.42
+T0880,26-Jul-22,C3094,8,525.38,Credit Card,Pending,Laptop,4203.04
+T0891,26-Jul-22,C218,207,525.38,PayPal,Completed,Tablet,108753.66
+T0895,26-Jul-22,C1643,439,525.38,Cash,Completed,Smartphone,230641.82
+T0901,26-Jul-22,C2432,2,525.38,Credit Card,Completed,Smartphone,1050.76
+T0903,26-Jul-22,C2112,397,525.38,Credit Card,Failed,Tablet,208575.86
+T0913,26-Jul-22,C1649,481,525.38,Credit Card,Pending,Smartphone,252707.78
+T0918,26-Jul-22,C2485,6,525.38,PayPal,Completed,Smartphone,3152.28
+T0920,26-Jul-22,C2961,257,525.38,Credit Card,Completed,Tablet,135022.66
+T0921,26-Jul-22,C3301,6,525.38,Credit Card,Failed,Smartphone,3152.28
+T0927,26-Jul-22,C2023,2,525.38,PayPal,Failed,Laptop,1050.76
+T0936,26-Jul-22,C998,137,525.38,Credit Card,Completed,Tablet,71977.06
+T0938,26-Jul-22,C3746,2,525.38,PayPal,Completed,Smartphone,1050.76
+T0940,26-Jul-22,C944,5,525.38,PayPal,Failed,Tablet,2626.9
+T0943,26-Jul-22,C2005,969,525.38,Credit Card,Failed,Tablet,509093.22
+T0944,26-Jul-22,C2752,1,525.38,Credit Card,Completed,Coffee Machine,525.38
+T0953,26-Jul-22,C3083,7,525.38,Credit Card,Failed,Tablet,3677.66
+T0960,26-Jul-22,C4339,184,525.38,PayPal,Failed,Smartphone,96669.92
+T0962,26-Jul-22,C4535,8,525.38,Cash,Completed,Smartphone,4203.04
+T0963,26-Jul-22,C3284,2,525.38,PayPal,Completed,Headphones,1050.76
+T0968,26-Jul-22,C1504,764,525.38,Credit Card,Pending,Smartphone,401390.32
+T0972,26-Jul-22,C142,9,525.38,PayPal,Completed,Headphones,4728.42
+T0973,26-Jul-22,C1047,523,525.38,Credit Card,Pending,Smartphone,274773.74
+T0974,26-Jul-22,C2224,6,525.38,Cash,Completed,Coffee Machine,3152.28
+T0977,26-Jul-22,C4211,5,525.38,Credit Card,Completed,Tablet,2626.9
+T0978,26-Jul-22,C335,1,525.38,PayPal,Pending,Headphones,525.38
+T0018,26-Jul-22,C847,7,108.44,Credit Card,Completed,Coffee Machine,759.08
+T0028,26-Jul-22,C3025,7,797.34,PayPal,Completed,Smartphone,5581.38
+T0051,26-Jul-22,C591,272,253.73,Cash,Pending,Coffee Machine,69014.56
+T0063,26-Jul-22,C185,8,591.26,Credit Card,Pending,Tablet,4730.08
+T0065,26-Jul-22,C4884,6,261.1,PayPal,Pending,Smartphone,1566.6
+T0130,26-Jul-22,C3104,5,594.77,PayPal,Pending,Smartphone,2973.85
+T0135,26-Jul-22,C820,8,999.68,Credit Card,Failed,Laptop,7997.44
+T0186,26-Jul-22,C4027,246,720.97,Credit Card,Pending,Smartphone,177358.62
+T0217,26-Jul-22,C184,698,721.69,PayPal,Completed,Smartphone,503739.62
+T0231,26-Jul-22,C2023,7,54.4,PayPal,Completed,Tablet,380.8
+T0275,26-Jul-22,C1658,853,930.53,PayPal,Completed,Headphones,793742.09
+T0283,26-Jul-22,C3173,5,161.87,Credit Card,Completed,Tablet,809.35
+T0315,26-Jul-22,C842,4,421.93,Credit Card,Completed,Tablet,1687.72
+T0341,26-Jul-22,C2312,1,894.17,PayPal,Failed,Headphones,894.17
+T0368,26-Jul-22,C4370,830,670.97,PayPal,Pending,Tablet,556905.1
+T0393,26-Jul-22,C1948,953,477.48,Cash,Completed,Headphones,455038.44
+T0399,26-Jul-22,C2023,8,931.52,Cash,Completed,Laptop,7452.16
+T0432,26-Jul-22,C1006,675,760.5,Credit Card,Pending,Headphones,513337.5
+T0444,26-Jul-22,C2023,476,500.18,PayPal,Failed,Coffee Machine,238085.68
+T0451,26-Jul-22,C2023,6,797.02,Credit Card,Completed,Coffee Machine,4782.12
+T0460,26-Jul-22,C3169,10,272.76,PayPal,Failed,Coffee Machine,2727.6
+T0479,26-Jul-22,C1634,5,392.56,Credit Card,Completed,Coffee Machine,1962.8
+T0483,26-Jul-22,C2222,8,604.33,PayPal,Completed,Coffee Machine,4834.64
+T0492,26-Jul-22,C3936,6,814.02,PayPal,Completed,Smartphone,4884.12
+T0498,26-Jul-22,C4250,10,481.43,PayPal,Completed,Coffee Machine,4814.3
+T0545,26-Jul-22,C2184,563,179.34,Cash,Pending,Smartphone,100968.42
+T0546,26-Jul-22,C3269,574,87.38,Credit Card,Completed,Laptop,50156.12
+T0560,26-Jul-22,C3672,887,176.89,PayPal,Completed,Headphones,156901.43
+T0610,26-Jul-22,C4186,5,776.51,PayPal,Completed,Smartphone,3882.55
+T0623,26-Jul-22,C3513,10,70.69,PayPal,Completed,Coffee Machine,706.9
+T0644,26-Jul-22,C1576,1,532.07,Credit Card,Completed,Headphones,532.07
+T0651,26-Jul-22,C4638,8,838.82,PayPal,Completed,Laptop,6710.56
+T0653,26-Jul-22,C1919,312,156.84,Credit Card,Pending,Tablet,48934.08
+T0729,26-Jul-22,C1747,2,783.94,PayPal,Completed,Tablet,1567.88
+T0770,26-Jul-22,C3242,5,440.06,Credit Card,Pending,Coffee Machine,2200.3
+T0792,26-Jul-22,C3449,7,986.54,Credit Card,Failed,Coffee Machine,6905.78
+T0821,26-Jul-22,C3046,1,406.34,PayPal,Pending,Tablet,406.34
+T0828,26-Jul-22,C1296,8,926.28,PayPal,Completed,Smartphone,7410.24
+T0866,26-Jul-22,C3306,8,465.9,PayPal,Pending,Headphones,3727.2
+T0907,26-Jul-22,C4042,644,315.02,Credit Card,Failed,Laptop,202872.88
+T0971,26-Jul-22,C4496,3,693.26,PayPal,Pending,Laptop,2079.78
+T0003,26-Jul-22,C2919,4,810.99,Credit Card,Completed,Tablet,3243.96
+T0009,26-Jul-22,C3387,10,461.7,PayPal,Pending,Tablet,4617
+T0023,26-Jul-22,C4877,538,733.83,PayPal,Completed,Tablet,394800.54
+T0059,26-Jul-22,C2809,4,329.62,Credit Card,Pending,Tablet,1318.48
+T0068,26-Jul-22,C4424,222,893.06,PayPal,Failed,Tablet,198259.32
+T0083,26-Jul-22,C2616,7,447.17,PayPal,Completed,Tablet,3130.19
+T0084,26-Jul-22,C722,4,811.19,PayPal,Failed,Tablet,3244.76
+T0086,26-Jul-22,C058,480,784.8,Cash,Pending,Tablet,376704
+T0101,26-Jul-22,C2318,367,272.64,Credit Card,Failed,Tablet,100058.88
+T0114,26-Jul-22,C4252,798,289.89,Cash,Pending,Tablet,231332.22
+T0124,26-Jul-22,C2837,10,463.14,PayPal,Failed,Tablet,4631.4
+T0142,26-Jul-22,C4226,7,862.48,Credit Card,Completed,Tablet,6037.36
+T0145,26-Jul-22,C2712,8,192.74,PayPal,Completed,Tablet,1541.92
+T0170,26-Jul-22,C872,10,921.49,PayPal,Pending,Tablet,9214.9
+T0195,26-Jul-22,C4563,279,845.9,PayPal,Failed,Tablet,236006.1
+T0265,26-Jul-22,C2978,1,167.71,PayPal,Completed,Tablet,167.71
+T0279,26-Jul-22,C294,7,68.68,Credit Card,Pending,Tablet,480.76
+T0288,26-Jul-22,C4094,3,626.42,PayPal,Completed,Tablet,1879.26
+T0308,26-Jul-22,C4265,9,488.86,Credit Card,Failed,Tablet,4399.74
+T0327,26-Jul-22,C3474,9,501.1,Credit Card,Pending,Tablet,4509.9
+T0356,26-Jul-22,C925,7,586.26,PayPal,Completed,Tablet,4103.82
+T0365,26-Jul-22,C2424,10,532.1,PayPal,Pending,Tablet,5321
+T0378,26-Jul-22,C1333,513,653.18,PayPal,Completed,Tablet,335081.34
+T0389,26-Jul-22,C4028,8,716.67,PayPal,Failed,Tablet,5733.36
+T0396,26-Jul-22,C4267,9,897.06,Credit Card,Pending,Tablet,8073.54
+T0398,26-Jul-22,C1737,9,911.54,Cash,Completed,Tablet,8203.86
+T0404,26-Jul-22,C1601,528,61.28,PayPal,Pending,Tablet,32355.84
+T0429,26-Jul-22,C3847,6,298.41,Credit Card,Failed,Tablet,1790.46
+T0437,26-Jul-22,C4213,269,71.97,Credit Card,Completed,Tablet,19359.93
+T0442,26-Jul-22,C985,726,162.39,PayPal,Failed,Tablet,117895.14
+T0445,26-Jul-22,C2279,9,924.43,Cash,Pending,Tablet,8319.87
+T0488,26-Jul-22,C4096,7,256.39,PayPal,Pending,Tablet,1794.73
+T0499,26-Jul-22,C613,4,296.68,PayPal,Pending,Tablet,1186.72
+T0510,26-Jul-22,C2362,8,461.5,Credit Card,Completed,Tablet,3692
+T0516,26-Jul-22,C2937,862,683.56,PayPal,Completed,Tablet,589228.72
+T0548,26-Jul-22,C3568,7,422,Cash,Failed,Tablet,2954
+T0550,26-Jul-22,C2023,10,233.02,Credit Card,Completed,Tablet,2330.2
+T0562,26-Jul-22,C4611,635,463.67,PayPal,Pending,Tablet,294430.45
+T0563,26-Jul-22,C4369,852,369.22,Cash,Pending,Tablet,314575.44
+T0566,26-Jul-22,C4995,6,997.24,Cash,Completed,Tablet,5983.44
+T0573,26-Jul-22,C473,6,186.39,Credit Card,Completed,Tablet,1118.34
+T0583,26-Jul-22,C3821,958,923.23,Credit Card,Failed,Tablet,884454.34
+T0592,26-Jul-22,C4525,7,558.96,PayPal,Pending,Tablet,3912.72
+T0593,26-Jul-22,C1265,694,418.96,PayPal,Pending,Tablet,290758.24
+T0594,26-Jul-22,C2206,7,853.75,Credit Card,Completed,Tablet,5976.25
+T0604,26-Jul-22,C3635,2,958.77,Credit Card,Pending,Tablet,1917.54
+T0609,26-Jul-22,C3993,675,791.49,Cash,Failed,Tablet,534255.75
+T0614,26-Jul-22,C2261,159,776.79,Credit Card,Pending,Tablet,123509.61
+T0617,26-Jul-22,C661,378,674.12,Credit Card,Completed,Tablet,254817.36
+T0626,26-Jul-22,C359,7,724.31,Credit Card,Pending,Tablet,5070.17
+T0660,26-Jul-22,C2023,897,900.02,Credit Card,Pending,Tablet,807317.94
+T0665,26-Jul-22,C4901,2,366.28,PayPal,Pending,Tablet,732.56
+T0717,26-Jul-22,C3910,9,547.64,Credit Card,Completed,Tablet,4928.76
+T0719,26-Jul-22,C1497,602,438.71,Credit Card,Failed,Tablet,264103.42
+T0743,26-Jul-22,C1030,6,501.25,Cash,Completed,Tablet,3007.5
+T0746,26-Jul-22,C594,1,755.08,Credit Card,Pending,Tablet,755.08
+T0777,26-Jul-22,C2627,1,700.08,Credit Card,Failed,Tablet,700.08
+T0796,26-Jul-22,C2064,877,453.17,Cash,Completed,Tablet,397430.09
+T0817,26-Jul-22,C3621,3,363.14,PayPal,Completed,Tablet,1089.42
+T0819,26-Jul-22,C1829,2,317.57,PayPal,Failed,Tablet,635.14
+T0836,26-Jul-22,C4775,752,70.41,PayPal,Completed,Tablet,52948.32
+T0837,26-Jul-22,C1440,5,802.91,PayPal,Completed,Tablet,4014.55
+T0843,26-Jul-22,C2956,664,731.02,PayPal,Pending,Tablet,485397.28
+T0844,26-Jul-22,C3172,9,425.57,PayPal,Completed,Tablet,3830.13
+T0865,26-Jul-22,C3627,4,945.44,Cash,Completed,Tablet,3781.76
+T0868,26-Jul-22,C746,10,61.63,PayPal,Pending,Tablet,616.3
+T0882,26-Jul-22,C3874,1,910.76,PayPal,Failed,Tablet,910.76
+T0904,26-Jul-22,C3984,5,594.14,PayPal,Completed,Tablet,2970.7
+T0933,26-Jul-22,C1766,7,467.94,Credit Card,Pending,Tablet,3275.58
+T0952,26-Jul-22,C4181,2,868.31,PayPal,Failed,Tablet,1736.62
+T0959,26-Jul-22,C1871,1,880.55,PayPal,Failed,Tablet,880.55
+T0961,26-Jul-22,C602,6,262.55,Credit Card,Completed,Tablet,1575.3
+T0975,26-Jul-22,C160,2,186.69,PayPal,Failed,Tablet,373.38
+T0029,26-Jul-22,C1345,5,295.77,PayPal,Pending,Smartphone,1478.85
+T0037,26-Jul-22,C2492,10,711.71,PayPal,Pending,Smartphone,7117.1
+T0045,26-Jul-22,C3393,5,653.39,Credit Card,Pending,Smartphone,3266.95
+T0058,26-Jul-22,C3286,469,424.32,PayPal,Completed,Smartphone,199006.08
+T0076,26-Jul-22,C2256,8,763.69,PayPal,Completed,Smartphone,6109.52
+T0099,26-Jul-22,C3685,909,585.48,PayPal,Completed,Smartphone,532201.32
+T0102,26-Jul-22,C4239,131,56.42,PayPal,Pending,Smartphone,7391.02
+T0110,26-Jul-22,C1186,8,451.46,PayPal,Pending,Smartphone,3611.68
+T0116,26-Jul-22,C3190,787,104.6,Credit Card,Completed,Smartphone,82320.2
+T0148,26-Jul-22,C513,778,887.29,Credit Card,Pending,Smartphone,690311.62
+T0153,26-Jul-22,C1021,222,734.99,PayPal,Completed,Smartphone,163167.78
+T0202,26-Jul-22,C1274,1,574.68,PayPal,Pending,Smartphone,574.68
+T0215,26-Jul-22,C4386,8,663.12,PayPal,Failed,Smartphone,5304.96
+T0224,26-Jul-22,C3588,8,345.88,Cash,Completed,Smartphone,2767.04
+T0229,26-Jul-22,C665,5,643.49,PayPal,Pending,Smartphone,3217.45
+T0232,26-Jul-22,C2304,802,513.5,PayPal,Completed,Smartphone,411827
+T0244,26-Jul-22,C2759,353,166.01,Credit Card,Pending,Smartphone,58601.53
+T0259,26-Jul-22,C3240,3,349.61,Credit Card,Pending,Smartphone,1048.83
+T0261,26-Jul-22,C2023,3,728.95,PayPal,Pending,Smartphone,2186.85
+T0273,26-Jul-22,C1922,611,903.92,Credit Card,Completed,Smartphone,552295.12
+T0290,26-Jul-22,C4420,995,919.58,Credit Card,Failed,Smartphone,914982.1
+T0306,26-Jul-22,C1422,4,696.04,Credit Card,Completed,Smartphone,2784.16
+T0324,26-Jul-22,C530,365,103.82,PayPal,Completed,Smartphone,37894.3
+T0325,26-Jul-22,C434,5,843.35,PayPal,Pending,Smartphone,4216.75
+T0342,26-Jul-22,C910,583,479.43,Cash,Failed,Smartphone,279507.69
+T0347,26-Jul-22,C3956,942,251.23,PayPal,Pending,Smartphone,236658.66
+T0364,26-Jul-22,C2560,9,678.48,Cash,Completed,Smartphone,6106.32
+T0371,26-Jul-22,C3388,6,451.69,PayPal,Failed,Smartphone,2710.14
+T0377,26-Jul-22,C3781,858,83.36,PayPal,Pending,Smartphone,71522.88
+T0379,26-Jul-22,C4606,6,648.9,Credit Card,Failed,Smartphone,3893.4
+T0382,26-Jul-22,C2023,635,360.73,Cash,Pending,Smartphone,229063.55
+T0401,26-Jul-22,C2990,8,740.37,PayPal,Pending,Smartphone,5922.96
+T0428,26-Jul-22,C2950,331,269.67,Cash,Failed,Smartphone,89260.77
+T0439,26-Jul-22,C3755,582,589.01,Credit Card,Completed,Smartphone,342803.82
+T0450,26-Jul-22,C3201,8,192.3,Credit Card,Completed,Smartphone,1538.4
+T0459,26-Jul-22,C1485,4,620.44,Credit Card,Pending,Smartphone,2481.76
+T0469,26-Jul-22,C794,8,387.44,PayPal,Completed,Smartphone,3099.52
+T0481,26-Jul-22,C2023,6,848.34,PayPal,Pending,Smartphone,5090.04
+T0509,26-Jul-22,C1117,119,575.34,Credit Card,Pending,Smartphone,68465.46
+T0533,26-Jul-22,C4345,6,463.81,Credit Card,Pending,Smartphone,2782.86
+T0544,26-Jul-22,C4373,2,51.99,PayPal,Completed,Smartphone,103.98
+T0549,26-Jul-22,C2452,10,165.35,Credit Card,Pending,Smartphone,1653.5
+T0557,26-Jul-22,C2023,9,879.23,Credit Card,Pending,Smartphone,7913.07
+T0561,26-Jul-22,C1014,815,178.71,PayPal,Failed,Smartphone,145648.65
+T0572,26-Jul-22,C2175,5,297.41,PayPal,Completed,Smartphone,1487.05
+T0577,26-Jul-22,C2023,1,306.8,Credit Card,Completed,Smartphone,306.8
+T0580,26-Jul-22,C747,3,583.84,PayPal,Completed,Smartphone,1751.52
+T0589,26-Jul-22,C307,7,633.45,PayPal,Pending,Smartphone,4434.15
+T0598,26-Jul-22,C3212,9,282.22,Credit Card,Pending,Smartphone,2539.98
+T0615,26-Jul-22,C650,3,942.14,Credit Card,Failed,Smartphone,2826.42
+T0637,26-Jul-22,C4796,911,477.52,Credit Card,Completed,Smartphone,435020.72
+T0654,26-Jul-22,C1774,10,945.32,Credit Card,Failed,Smartphone,9453.2
+T0655,26-Jul-22,C496,5,772.7,PayPal,Completed,Smartphone,3863.5
+T0671,26-Jul-22,C653,9,769.32,PayPal,Failed,Smartphone,6923.88
+T0681,26-Jul-22,C4967,435,474.13,Credit Card,Failed,Smartphone,206246.55
+T0684,26-Jul-22,C522,5,201.54,Credit Card,Pending,Smartphone,1007.7
+T0685,26-Jul-22,C643,800,468.69,PayPal,Completed,Smartphone,374952
+T0709,26-Jul-22,C3375,4,634.75,Cash,Completed,Smartphone,2539
+T0710,26-Jul-22,C188,1,786.97,PayPal,Completed,Smartphone,786.97
+T0712,26-Jul-22,C3751,4,528.49,Credit Card,Failed,Smartphone,2113.96
+T0718,26-Jul-22,C385,346,253.77,Credit Card,Pending,Smartphone,87804.42
+T0737,26-Jul-22,C2027,592,974.75,PayPal,Completed,Smartphone,577052
+T0739,26-Jul-22,C2023,4,313.54,Credit Card,Pending,Smartphone,1254.16
+T0741,26-Jul-22,C1609,10,205.16,Cash,Failed,Smartphone,2051.6
+T0755,26-Jul-22,C923,929,57.5,PayPal,Pending,Smartphone,53417.5
+T0757,26-Jul-22,C778,6,380.24,PayPal,Pending,Smartphone,2281.44
+T0787,26-Jul-22,C515,2,244.03,Cash,Pending,Smartphone,488.06
+T0797,26-Jul-22,C1473,277,301.2,PayPal,Failed,Smartphone,83432.4
+T0800,26-Jul-22,C2890,821,249.83,Cash,Completed,Smartphone,205110.43
+T0801,26-Jul-22,C3342,679,97.61,PayPal,Completed,Smartphone,66277.19
+T0824,26-Jul-22,C4054,7,116.31,PayPal,Completed,Smartphone,814.17
+T0826,26-Jul-22,C4227,10,643.99,PayPal,Pending,Smartphone,6439.9
+T0872,26-Jul-22,C615,4,406.03,Credit Card,Failed,Smartphone,1624.12
+T0873,26-Jul-22,C3092,10,661.12,Credit Card,Pending,Smartphone,6611.2
+T0874,26-Jul-22,C3060,616,238.28,Credit Card,Completed,Smartphone,146780.48
+T0881,26-Jul-22,C2656,5,636.79,PayPal,Failed,Smartphone,3183.95
+T0912,26-Jul-22,C4699,3,64.35,Cash,Completed,Smartphone,193.05
+T0939,26-Jul-22,C419,9,376.98,Credit Card,Pending,Smartphone,3392.82
+T0950,26-Jul-22,C2936,4,899.26,Credit Card,Failed,Smartphone,3597.04
+T0964,26-Jul-22,C4620,4,523.86,PayPal,Completed,Smartphone,2095.44
+T0966,26-Jul-22,C1667,1,152.03,PayPal,Completed,Smartphone,152.03
+T0010,26-Jul-22,C2846,1,404.89,Credit Card,Pending,Laptop,404.89
+T0011,26-Jul-22,C1004,10,600.84,PayPal,Completed,Laptop,6008.4
+T0036,26-Jul-22,C292,2,596.43,PayPal,Completed,Laptop,1192.86
+T0066,26-Jul-22,C4996,399,416.86,PayPal,Pending,Laptop,166327.14
+T0075,26-Jul-22,C3892,6,310.01,PayPal,Pending,Laptop,1860.06
+T0079,26-Jul-22,C4545,10,523.97,PayPal,Pending,Laptop,5239.7
+T0082,26-Jul-22,C2023,2,386.65,PayPal,Pending,Laptop,773.3
+T0090,26-Jul-22,C1678,8,530.14,Cash,Completed,Laptop,4241.12
+T0095,26-Jul-22,C529,2,149.55,Credit Card,Pending,Laptop,299.1
+T0106,26-Jul-22,C4261,670,197.03,PayPal,Failed,Laptop,132010.1
+T0126,26-Jul-22,C572,630,224.96,Credit Card,Pending,Laptop,141724.8
+T0131,26-Jul-22,C2556,1,177.14,Credit Card,Completed,Laptop,177.14
+T0151,26-Jul-22,C4252,946,234.97,PayPal,Completed,Laptop,222281.62
+T0156,26-Jul-22,C3890,8,947.03,Credit Card,Completed,Laptop,7576.24
+T0191,26-Jul-22,C4984,6,770.69,Credit Card,Completed,Laptop,4624.14
+T0200,26-Jul-22,C1561,9,428.33,PayPal,Completed,Laptop,3854.97
+T0201,26-Jul-22,C4339,4,305.68,PayPal,Completed,Laptop,1222.72
+T0207,26-Jul-22,C2862,9,423.1,PayPal,Pending,Laptop,3807.9
+T0219,26-Jul-22,C3102,4,275.07,Cash,Completed,Laptop,1100.28
+T0227,26-Jul-22,C4300,8,150.31,Credit Card,Failed,Laptop,1202.48
+T0243,26-Jul-22,C2493,5,888.05,Credit Card,Pending,Laptop,4440.25
+T0263,26-Jul-22,C3570,952,111.49,PayPal,Pending,Laptop,106138.48
+T0285,26-Jul-22,C2052,534,266.92,Credit Card,Failed,Laptop,142535.28
+T0297,26-Jul-22,C3928,160,581.14,PayPal,Completed,Laptop,92982.4
+T0305,26-Jul-22,C2023,4,682.12,PayPal,Pending,Laptop,2728.48
+T0321,26-Jul-22,C694,3,167.72,Cash,Completed,Laptop,503.16
+T0326,26-Jul-22,C4321,2,488.31,PayPal,Completed,Laptop,976.62
+T0353,26-Jul-22,C048,761,193.23,Credit Card,Completed,Laptop,147048.03
+T0372,26-Jul-22,C1373,1,450.56,Credit Card,Pending,Laptop,450.56
+T0375,26-Jul-22,C3066,5,466.37,Cash,Completed,Laptop,2331.85
+T0387,26-Jul-22,C2676,317,522.25,Credit Card,Pending,Laptop,165553.25
+T0400,26-Jul-22,C3132,9,299.14,Credit Card,Completed,Laptop,2692.26
+T0407,26-Jul-22,C2883,5,801.15,Credit Card,Completed,Laptop,4005.75
+T0413,26-Jul-22,C946,582,843.02,PayPal,Pending,Laptop,490637.64
+T0414,26-Jul-22,C424,4,649.58,Credit Card,Pending,Laptop,2598.32
+T0420,26-Jul-22,C122,637,542.43,PayPal,Pending,Laptop,345527.91
+T0446,26-Jul-22,C2425,197,449.4,PayPal,Failed,Laptop,88531.8
+T0465,26-Jul-22,C4371,8,443.11,PayPal,Completed,Laptop,3544.88
+T0480,26-Jul-22,C1831,129,643.3,Credit Card,Pending,Laptop,82985.7
+T0482,26-Jul-22,C708,374,971.09,Credit Card,Pending,Laptop,363187.66
+T0507,26-Jul-22,C4591,5,911.03,PayPal,Pending,Laptop,4555.15
+T0518,26-Jul-22,C3217,7,131.3,Credit Card,Completed,Laptop,919.1
+T0528,26-Jul-22,C2008,277,453.09,PayPal,Completed,Laptop,125505.93
+T0529,26-Jul-22,C965,9,914.23,Cash,Completed,Laptop,8228.07
+T0540,26-Jul-22,C3488,869,598.35,PayPal,Failed,Laptop,519966.15
+T0574,26-Jul-22,C672,3,918.36,Credit Card,Failed,Laptop,2755.08
+T0624,26-Jul-22,C1362,6,876.53,PayPal,Completed,Laptop,5259.18
+T0630,26-Jul-22,C530,6,220.01,PayPal,Completed,Laptop,1320.06
+T0633,26-Jul-22,C2926,407,833.52,Cash,Completed,Laptop,339242.64
+T0639,26-Jul-22,C452,8,254.02,PayPal,Completed,Laptop,2032.16
+T0658,26-Jul-22,C3333,212,928.86,PayPal,Completed,Laptop,196918.32
+T0662,26-Jul-22,C4732,7,148.38,Credit Card,Failed,Laptop,1038.66
+T0667,26-Jul-22,C195,381,986.37,Credit Card,Pending,Laptop,375806.97
+T0676,26-Jul-22,C3656,288,58.3,PayPal,Pending,Laptop,16790.4
+T0678,26-Jul-22,C3766,467,749.7,Credit Card,Completed,Laptop,350109.9
+T0683,26-Jul-22,C4261,4,951.18,Credit Card,Completed,Laptop,3804.72
+T0692,26-Jul-22,C1293,8,284.73,PayPal,Completed,Laptop,2277.84
+T0700,26-Jul-22,C2013,725,56.16,PayPal,Pending,Laptop,40716
+T0711,26-Jul-22,C3617,714,712.03,Credit Card,Completed,Laptop,508389.42
+T0716,26-Jul-22,C1574,8,85.55,Credit Card,Failed,Laptop,684.4
+T0750,26-Jul-22,C4706,2,152.24,PayPal,Failed,Laptop,304.48
+T0775,26-Jul-22,C3581,5,300.76,PayPal,Completed,Laptop,1503.8
+T0786,26-Jul-22,C2069,7,987.21,PayPal,Pending,Laptop,6910.47
+T0789,26-Jul-22,C4968,628,520.99,PayPal,Completed,Laptop,327181.72
+T0808,26-Jul-22,C148,612,515.63,Credit Card,Completed,Laptop,315565.56
+T0813,26-Jul-22,C4240,742,511.13,Cash,Pending,Laptop,379258.46
+T0820,26-Jul-22,C3013,8,789.39,PayPal,Failed,Laptop,6315.12
+T0823,26-Jul-22,C1408,8,358.84,PayPal,Completed,Laptop,2870.72
+T0829,26-Jul-22,C2023,104,555.06,Credit Card,Pending,Laptop,57726.24
+T0845,26-Jul-22,C1306,7,439.92,Credit Card,Pending,Laptop,3079.44
+T0847,26-Jul-22,C2869,4,508.82,PayPal,Failed,Laptop,2035.28
+T0849,26-Jul-22,C3943,7,773.42,PayPal,Completed,Laptop,5413.94
+T0859,26-Jul-22,C4886,264,256.3,PayPal,Failed,Laptop,67663.2
+T0877,26-Jul-22,C3251,113,514.79,PayPal,Completed,Laptop,58171.27
+T0894,26-Jul-22,C931,421,908.14,PayPal,Pending,Laptop,382326.94
+T0917,26-Jul-22,C2007,8,490.19,PayPal,Failed,Laptop,3921.52
+T0931,26-Jul-22,C2023,869,562.07,PayPal,Completed,Laptop,488438.83
+T0934,26-Jul-22,C2481,7,428.66,Credit Card,Pending,Laptop,3000.62
+T0946,26-Jul-22,C4801,3,792.27,PayPal,Pending,Laptop,2376.81
+T0948,26-Jul-22,C358,9,340.49,Credit Card,Completed,Laptop,3064.41
+T0957,26-Jul-22,C483,7,590.26,Credit Card,Completed,Laptop,4131.82
+T0965,26-Jul-22,C2054,831,77.94,Credit Card,Pending,Laptop,64768.14
+T0008,26-Jul-22,C4736,669,86.92,Cash,Pending,Headphones,58149.48
+T0015,26-Jul-22,C3879,2,523.84,Credit Card,Pending,Headphones,1047.68
+T0048,26-Jul-22,C987,5,527.1,Credit Card,Pending,Headphones,2635.5
+T0060,26-Jul-22,C2023,9,774.74,PayPal,Completed,Headphones,6972.66
+T0061,26-Jul-22,C3123,6,692.7,Credit Card,Completed,Headphones,4156.2
+T0088,26-Jul-22,C4004,9,381,PayPal,Completed,Headphones,3429
+T0098,26-Jul-22,C1341,9,724.92,Credit Card,Completed,Headphones,6524.28
+T0109,26-Jul-22,C1809,6,380.72,PayPal,Completed,Headphones,2284.32
+T0115,26-Jul-22,C4022,8,261.14,PayPal,Pending,Headphones,2089.12
+T0118,26-Jul-22,C2778,6,276.43,Credit Card,Completed,Headphones,1658.58
+T0123,26-Jul-22,C2203,3,869.8,Credit Card,Pending,Headphones,2609.4
+T0141,26-Jul-22,C869,564,499.88,Credit Card,Failed,Headphones,281932.32
+T0168,26-Jul-22,C2741,9,963.4,PayPal,Completed,Headphones,8670.6
+T0169,26-Jul-22,C1460,9,699.57,Cash,Completed,Headphones,6296.13
+T0172,26-Jul-22,C3007,10,908.64,PayPal,Completed,Headphones,9086.4
+T0184,26-Jul-22,C3954,4,501.18,Credit Card,Completed,Headphones,2004.72
+T0194,26-Jul-22,C751,4,225.28,Credit Card,Pending,Headphones,901.12
+T0198,26-Jul-22,C199,826,895.66,PayPal,Completed,Headphones,739815.16
+T0213,26-Jul-22,C2547,7,415.8,Credit Card,Completed,Headphones,2910.6
+T0234,26-Jul-22,C4286,585,808.55,Credit Card,Completed,Headphones,473001.75
+T0246,26-Jul-22,C3759,1,641.51,Credit Card,Completed,Headphones,641.51
+T0247,26-Jul-22,C4707,767,902.91,PayPal,Completed,Headphones,692531.97
+T0256,26-Jul-22,C4077,241,130.05,Credit Card,Pending,Headphones,31342.05
+T0266,26-Jul-22,C1796,3,900.39,Cash,Failed,Headphones,2701.17
+T0293,26-Jul-22,C4257,1,876.37,Credit Card,Completed,Headphones,876.37
+T0307,26-Jul-22,C4222,5,267.86,Credit Card,Pending,Headphones,1339.3
+T0310,26-Jul-22,C656,651,127.14,PayPal,Pending,Headphones,82768.14
+T0314,26-Jul-22,C3587,4,221.09,Cash,Pending,Headphones,884.36
+T0316,26-Jul-22,C4410,10,496.12,Credit Card,Completed,Headphones,4961.2
+T0320,26-Jul-22,C2275,8,952.95,Cash,Pending,Headphones,7623.6
+T0329,26-Jul-22,C3235,8,241.3,Credit Card,Pending,Headphones,1930.4
+T0334,26-Jul-22,C441,10,316.5,Cash,Pending,Headphones,3165
+T0335,26-Jul-22,C4468,10,747.57,Credit Card,Completed,Headphones,7475.7
+T0340,26-Jul-22,C1143,10,291.5,Credit Card,Completed,Headphones,2915
+T0360,26-Jul-22,C4712,5,776.53,PayPal,Pending,Headphones,3882.65
+T0376,26-Jul-22,C4647,383,177.45,Credit Card,Pending,Headphones,67963.35
+T0390,26-Jul-22,C1247,5,100.58,Credit Card,Completed,Headphones,502.9
+T0415,26-Jul-22,C3427,249,850.27,Credit Card,Pending,Headphones,211717.23
+T0427,26-Jul-22,C2158,9,531.11,Credit Card,Pending,Headphones,4779.99
+T0453,26-Jul-22,C3641,1,960.58,PayPal,Failed,Headphones,960.58
+T0462,26-Jul-22,C762,4,219.89,Credit Card,Failed,Headphones,879.56
+T0473,26-Jul-22,C3037,3,622.99,Cash,Completed,Headphones,1868.97
+T0491,26-Jul-22,C4199,4,360.08,PayPal,Pending,Headphones,1440.32
+T0493,26-Jul-22,C1760,9,687.91,Cash,Pending,Headphones,6191.19
+T0496,26-Jul-22,C2023,3,757.19,PayPal,Completed,Headphones,2271.57
+T0501,26-Jul-22,C2874,8,621.61,Credit Card,Pending,Headphones,4972.88
+T0502,26-Jul-22,C3334,8,693.05,Credit Card,Pending,Headphones,5544.4
+T0515,26-Jul-22,C4635,10,551.91,Cash,Pending,Headphones,5519.1
+T0520,26-Jul-22,C3992,542,341.75,Cash,Completed,Headphones,185228.5
+T0530,26-Jul-22,C2610,10,869.68,Cash,Completed,Headphones,8696.8
+T0537,26-Jul-22,C1270,1,997.81,Credit Card,Completed,Headphones,997.81
+T0547,26-Jul-22,C1632,1,265.07,Cash,Completed,Headphones,265.07
+T0567,26-Jul-22,C4385,8,737.26,PayPal,Failed,Headphones,5898.08
+T0571,26-Jul-22,C3260,974,885.87,PayPal,Completed,Headphones,862837.38
+T0607,26-Jul-22,C2992,8,725.03,Credit Card,Completed,Headphones,5800.24
+T0627,26-Jul-22,C1671,662,60.58,Credit Card,Pending,Headphones,40103.96
+T0629,26-Jul-22,C3711,10,56.33,PayPal,Completed,Headphones,563.3
+T0631,26-Jul-22,C2746,586,369.34,Cash,Completed,Headphones,216433.24
+T0650,26-Jul-22,C3596,10,196.93,PayPal,Completed,Headphones,1969.3
+T0656,26-Jul-22,C1574,443,200.6,PayPal,Completed,Headphones,88865.8
+T0668,26-Jul-22,C4075,435,496.21,PayPal,Completed,Headphones,215851.35
+T0672,26-Jul-22,C4800,4,913.14,Credit Card,Completed,Headphones,3652.56
+T0693,26-Jul-22,C3795,3,324.7,Credit Card,Completed,Headphones,974.1
+T0697,26-Jul-22,C2023,8,126.31,Credit Card,Completed,Headphones,1010.48
+T0702,26-Jul-22,C2393,8,448.19,PayPal,Completed,Headphones,3585.52
+T0704,26-Jul-22,C2161,10,73.97,PayPal,Failed,Headphones,739.7
+T0722,26-Jul-22,C2023,830,414.62,PayPal,Completed,Headphones,344134.6
+T0740,26-Jul-22,C2895,502,704.61,Credit Card,Completed,Headphones,353714.22
+T0751,26-Jul-22,C4353,8,450.08,Cash,Completed,Headphones,3600.64
+T0754,26-Jul-22,C2091,5,625.32,PayPal,Pending,Headphones,3126.6
+T0758,26-Jul-22,C3175,851,975.39,Credit Card,Pending,Headphones,830056.89
+T0760,26-Jul-22,C4296,715,559.36,PayPal,Pending,Headphones,399942.4
+T0765,26-Jul-22,C462,970,132.8,Credit Card,Completed,Headphones,128816
+T0771,26-Jul-22,C2886,246,93.49,PayPal,Pending,Headphones,22998.54
+T0779,26-Jul-22,C695,9,168.54,Credit Card,Failed,Headphones,1516.86
+T0785,26-Jul-22,C3193,6,130.79,Credit Card,Completed,Headphones,784.74
+T0799,26-Jul-22,C2023,215,934.13,PayPal,Completed,Headphones,200837.95
+T0802,26-Jul-22,C440,8,680.37,Credit Card,Completed,Headphones,5442.96
+T0803,26-Jul-22,C054,1,335.47,PayPal,Failed,Headphones,335.47
+T0822,26-Jul-22,C2023,6,284.76,PayPal,Failed,Headphones,1708.56
+T0858,26-Jul-22,C159,1,853.01,PayPal,Completed,Headphones,853.01
+T0898,26-Jul-22,C3436,2,875.92,Credit Card,Completed,Headphones,1751.84
+T0929,26-Jul-22,C1267,150,597.81,Credit Card,Failed,Headphones,89671.5
+T0941,26-Jul-22,C4756,1,387.2,PayPal,Pending,Headphones,387.2
+T0005,26-Jul-22,C3488,10,763.12,PayPal,Completed,Coffee Machine,7631.2
+T0021,26-Jul-22,C1137,856,488.86,Credit Card,Failed,Coffee Machine,418464.16
+T0027,26-Jul-22,C2702,5,555.61,Credit Card,Completed,Coffee Machine,2778.05
+T0033,26-Jul-22,C1844,3,546.78,PayPal,Failed,Coffee Machine,1640.34
+T0034,26-Jul-22,C1406,3,120.68,Credit Card,Completed,Coffee Machine,362.04
+T0046,26-Jul-22,C2797,825,788.77,PayPal,Completed,Coffee Machine,650735.25
+T0056,26-Jul-22,C4020,153,500.92,PayPal,Completed,Coffee Machine,76640.76
+T0070,26-Jul-22,C4445,787,197.83,PayPal,Completed,Coffee Machine,155692.21
+T0080,26-Jul-22,C3707,4,933.72,PayPal,Pending,Coffee Machine,3734.88
+T0096,26-Jul-22,C1336,198,315.08,Cash,Completed,Coffee Machine,62385.84
+T0100,26-Jul-22,C1810,808,157.04,PayPal,Pending,Coffee Machine,126888.32
+T0104,26-Jul-22,C4574,857,322.36,Cash,Pending,Coffee Machine,276262.52
+T0120,26-Jul-22,C2023,7,159.46,PayPal,Failed,Coffee Machine,1116.22
+T0150,26-Jul-22,C3843,7,497.41,PayPal,Completed,Coffee Machine,3481.87
+T0161,26-Jul-22,C4414,4,864.05,PayPal,Failed,Coffee Machine,3456.2
+T0164,26-Jul-22,C2345,10,913.2,Credit Card,Completed,Coffee Machine,9132
+T0166,26-Jul-22,C222,3,818.04,PayPal,Completed,Coffee Machine,2454.12
+T0173,26-Jul-22,C2195,267,996.89,Credit Card,Completed,Coffee Machine,266169.63
+T0193,26-Jul-22,C3191,106,330.3,Cash,Completed,Coffee Machine,35011.8
+T0208,26-Jul-22,C2023,2,533.98,Cash,Completed,Coffee Machine,1067.96
+T0211,26-Jul-22,C2023,2,145.2,Credit Card,Completed,Coffee Machine,290.4
+T0212,26-Jul-22,C3724,938,345.74,PayPal,Completed,Coffee Machine,324304.12
+T0222,26-Jul-22,C2874,10,499.76,PayPal,Pending,Coffee Machine,4997.6
+T0238,26-Jul-22,C3827,8,125.68,Cash,Completed,Coffee Machine,1005.44
+T0239,26-Jul-22,C3416,807,267.2,Cash,Completed,Coffee Machine,215630.4
+T0257,26-Jul-22,C4274,6,702.24,PayPal,Completed,Coffee Machine,4213.44
+T0260,26-Jul-22,C3973,383,368.46,Credit Card,Completed,Coffee Machine,141120.18
+T0264,26-Jul-22,C4190,736,264.4,Credit Card,Pending,Coffee Machine,194598.4
+T0276,26-Jul-22,C3811,6,767.7,Cash,Completed,Coffee Machine,4606.2
+T0295,26-Jul-22,C3275,7,759.65,Cash,Completed,Coffee Machine,5317.55
+T0296,26-Jul-22,C1221,10,189.2,Credit Card,Completed,Coffee Machine,1892
+T0330,26-Jul-22,C4439,8,219.55,PayPal,Failed,Coffee Machine,1756.4
+T0344,26-Jul-22,C3624,239,940.5,PayPal,Pending,Coffee Machine,224779.5
+T0349,26-Jul-22,C2023,2,419.71,Credit Card,Completed,Coffee Machine,839.42
+T0362,26-Jul-22,C205,8,681.09,PayPal,Failed,Coffee Machine,5448.72
+T0369,26-Jul-22,C2751,8,703.21,Cash,Failed,Coffee Machine,5625.68
+T0381,26-Jul-22,C3844,8,660.94,Cash,Failed,Coffee Machine,5287.52
+T0406,26-Jul-22,C2117,340,641.62,Credit Card,Completed,Coffee Machine,218150.8
+T0409,26-Jul-22,C3422,10,53.48,PayPal,Pending,Coffee Machine,534.8
+T0417,26-Jul-22,C3776,9,424.75,PayPal,Pending,Coffee Machine,3822.75
+T0418,26-Jul-22,C426,6,801.34,Credit Card,Pending,Coffee Machine,4808.04
+T0419,26-Jul-22,C4683,4,330.65,PayPal,Failed,Coffee Machine,1322.6
+T0424,26-Jul-22,C2158,8,643.57,Credit Card,Completed,Coffee Machine,5148.56
+T0425,26-Jul-22,C559,549,976.65,PayPal,Completed,Coffee Machine,536180.85
+T0430,26-Jul-22,C2109,10,636.79,PayPal,Failed,Coffee Machine,6367.9
+T0452,26-Jul-22,C1047,5,55.56,Credit Card,Completed,Coffee Machine,277.8
+T0456,26-Jul-22,C2023,2,119.78,Credit Card,Completed,Coffee Machine,239.56
+T0474,26-Jul-22,C1854,3,825.18,PayPal,Pending,Coffee Machine,2475.54
+T0476,26-Jul-22,C1790,7,351.29,PayPal,Pending,Coffee Machine,2459.03
+T0485,26-Jul-22,C4043,331,117.11,PayPal,Failed,Coffee Machine,38763.41
+T0504,26-Jul-22,C2023,8,254.51,PayPal,Failed,Coffee Machine,2036.08
+T0513,26-Jul-22,C919,10,382.4,Cash,Completed,Coffee Machine,3824
+T0517,26-Jul-22,C2709,152,192.49,Credit Card,Completed,Coffee Machine,29258.48
+T0535,26-Jul-22,C1538,770,419.13,PayPal,Pending,Coffee Machine,322730.1
+T0555,26-Jul-22,C168,721,191.37,Credit Card,Pending,Coffee Machine,137977.77
+T0568,26-Jul-22,C2090,3,927.98,PayPal,Completed,Coffee Machine,2783.94
+T0578,26-Jul-22,C1265,10,650.26,PayPal,Completed,Coffee Machine,6502.6
+T0582,26-Jul-22,C1054,5,615.61,Credit Card,Failed,Coffee Machine,3078.05
+T0618,26-Jul-22,C1037,10,351.92,PayPal,Pending,Coffee Machine,3519.2
+T0619,26-Jul-22,C2023,6,640.18,PayPal,Completed,Coffee Machine,3841.08
+T0635,26-Jul-22,C2327,306,437.38,Cash,Completed,Coffee Machine,133838.28
+T0636,26-Jul-22,C4848,4,544.26,PayPal,Failed,Coffee Machine,2177.04
+T0659,26-Jul-22,C2189,8,753.13,Credit Card,Pending,Coffee Machine,6025.04
+T0669,26-Jul-22,C3559,2,396.06,Credit Card,Failed,Coffee Machine,792.12
+T0673,26-Jul-22,C3660,480,334.85,Credit Card,Failed,Coffee Machine,160728
+T0686,26-Jul-22,C4087,8,265.11,Credit Card,Pending,Coffee Machine,2120.88
+T0687,26-Jul-22,C1454,6,578.76,PayPal,Completed,Coffee Machine,3472.56
+T0699,26-Jul-22,C427,8,485.34,PayPal,Completed,Coffee Machine,3882.72
+T0703,26-Jul-22,C2592,3,908.86,Credit Card,Failed,Coffee Machine,2726.58
+T0723,26-Jul-22,C3145,7,909.52,Credit Card,Pending,Coffee Machine,6366.64
+T0732,26-Jul-22,C391,6,57.98,Cash,Completed,Coffee Machine,347.88
+T0742,26-Jul-22,C1854,994,487.52,Cash,Completed,Coffee Machine,484594.88
+T0756,26-Jul-22,C4014,6,562.71,PayPal,Failed,Coffee Machine,3376.26
+T0759,26-Jul-22,C2095,4,153.56,PayPal,Failed,Coffee Machine,614.24
+T0762,26-Jul-22,C3048,292,260,Credit Card,Completed,Coffee Machine,75920
+T0768,26-Jul-22,C1080,9,273.43,Credit Card,Completed,Coffee Machine,2460.87
+T0790,26-Jul-22,C4107,2,665.33,Cash,Completed,Coffee Machine,1330.66
+T0791,26-Jul-22,C4709,126,389.45,Credit Card,Pending,Coffee Machine,49070.7
+T0793,26-Jul-22,C808,10,732.13,PayPal,Completed,Coffee Machine,7321.3
+T0810,26-Jul-22,C3408,3,770.47,Credit Card,Completed,Coffee Machine,2311.41
+T0816,26-Jul-22,C824,517,667.28,Credit Card,Pending,Coffee Machine,344983.76
+T0832,26-Jul-22,C4137,317,249.68,PayPal,Pending,Coffee Machine,79148.56
+T0840,26-Jul-22,C3939,808,853.86,PayPal,Failed,Coffee Machine,689918.88
+T0841,26-Jul-22,C4796,1,533.72,PayPal,Completed,Coffee Machine,533.72
+T0846,26-Jul-22,C2974,521,923.47,Credit Card,Completed,Coffee Machine,481127.87
+T0851,26-Jul-22,C198,645,182.99,Cash,Pending,Coffee Machine,118028.55
+T0856,26-Jul-22,C1437,10,605.23,Credit Card,Pending,Coffee Machine,6052.3
+T0869,26-Jul-22,C3168,8,645.61,PayPal,Pending,Coffee Machine,5164.88
+T0885,26-Jul-22,C242,593,914.3,Credit Card,Failed,Coffee Machine,542179.9
+T0888,26-Jul-22,C2907,6,903.14,Credit Card,Completed,Coffee Machine,5418.84
+T0890,26-Jul-22,C404,8,429.98,Cash,Completed,Coffee Machine,3439.84
+T0902,26-Jul-22,C1575,6,396.78,Credit Card,Completed,Coffee Machine,2380.68
+T0908,26-Jul-22,C4688,2,218.7,Credit Card,Failed,Coffee Machine,437.4
+T0914,26-Jul-22,C2012,422,862.22,Credit Card,Completed,Coffee Machine,363856.84
+T0926,26-Jul-22,C4520,305,715.6,PayPal,Completed,Coffee Machine,218258
+T0951,26-Jul-22,C3184,5,766.3,PayPal,Failed,Coffee Machine,3831.5
+T0956,26-Jul-22,C2738,3,552.67,PayPal,Pending,Coffee Machine,1658.01
+T0958,26-Jul-22,C2436,931,189.87,PayPal,Pending,Coffee Machine,176768.97
+T0970,26-Jul-22,C1450,4,818.83,Credit Card,Completed,Coffee Machine,3275.32
+T0001,02-Aug-24,C2205,5,420.21,PayPal,Pending,Headphones,2101.05
+T0002,10-Feb-20,C3156,469,445.34,Credit Card,Pending,Coffee Machine,208864.46
+T0004,17-Aug-20,C3009,7,868.61,PayPal,Pending,Tablet,6080.27
+T0014,19-Jun-20,C2992,696,905.51,Credit Card,Failed,Coffee Machine,630234.96
+T0017,07-Jul-20,C3776,236,94.56,Credit Card,Pending,Smartphone,22316.16
+T0025,18-Nov-22,C4985,114,276.94,PayPal,Pending,Tablet,31571.16
+T0031,17-Jul-24,C3672,5,787.99,Credit Card,Completed,Tablet,3939.95
+T0035,25-Jul-22,C2579,485,970.28,Credit Card,Completed,Coffee Machine,470585.8
+T0050,23-Apr-21,C2023,6,969.72,PayPal,Completed,Tablet,5818.32
+T0052,20-Dec-22,C4029,839,756.33,PayPal,Pending,Headphones,634560.87
+T0053,22-Jul-22,C1077,559,154.19,Credit Card,Failed,Laptop,86192.21
+T0055,17-Apr-24,C2474,867,130.23,Credit Card,Pending,Coffee Machine,112909.41
+T0069,03-Mar-21,C1757,5,750.98,Credit Card,Completed,Headphones,3754.9
+T0081,28-Feb-23,C3687,8,845.03,PayPal,Completed,Smartphone,6760.24
+T0087,10-Aug-20,C703,8,600.25,Cash,Completed,Laptop,4802
+T0091,16-May-23,C308,824,577.56,Credit Card,Failed,Coffee Machine,475909.44
+T0093,31-Dec-24,C3843,973,784.08,Credit Card,Pending,Tablet,762909.84
+T0103,04-Dec-22,C327,10,963.46,PayPal,Completed,Tablet,9634.6
+T0112,06-Sep-24,C4249,723,90.35,Credit Card,Failed,Laptop,65323.05
+T0113,08-Apr-20,C2894,8,86.42,PayPal,Completed,Headphones,691.36
+T0125,02-Dec-21,C086,667,681.87,PayPal,Pending,Coffee Machine,454807.29
+T0132,20-Aug-20,C1736,10,63.47,PayPal,Completed,Laptop,634.7
+T0133,12-Jul-21,C2977,137,97.99,Credit Card,Failed,Laptop,13424.63
+T0137,04-Aug-22,C4112,322,557.44,PayPal,Completed,Headphones,179495.68
+T0143,28-Jun-22,C3555,3,625.38,Credit Card,Completed,Smartphone,1876.14
+T0144,03-Feb-20,C4891,8,375.97,PayPal,Completed,Coffee Machine,3007.76
+T0147,06-Mar-23,C2023,2,574.74,Credit Card,Failed,Headphones,1149.48
+T0149,14-Sep-22,C2945,4,485.06,PayPal,Pending,Laptop,1940.24
+T0154,13-Jan-22,C3826,3,218.21,PayPal,Pending,Smartphone,654.63
+T0155,23-Jan-20,C1382,6,480.09,PayPal,Completed,Coffee Machine,2880.54
+T0157,01-Feb-21,C2917,304,863.77,Credit Card,Pending,Coffee Machine,262586.08
+T0162,25-Nov-24,C3287,9,850.5,Credit Card,Pending,Smartphone,7654.5
+T0163,11-Aug-21,C666,8,455.46,Credit Card,Pending,Smartphone,3643.68
+T0167,05-Aug-21,C2395,547,884.36,Credit Card,Pending,Coffee Machine,483744.92
+T0175,26-Sep-20,C4393,505,213.46,Cash,Completed,Laptop,107797.3
+T0177,04-Jan-25,C3662,4,460.83,PayPal,Completed,Tablet,1843.32
+T0179,19-Aug-21,C4160,622,121.82,Cash,Completed,Tablet,75772.04
+T0181,04-May-22,C887,359,365.48,Credit Card,Failed,Smartphone,131207.32
+T0182,24-Jul-21,C4140,916,516.11,Credit Card,Pending,Coffee Machine,472756.76
+T0185,14-May-24,C4308,779,388.04,PayPal,Completed,Smartphone,302283.16
+T0188,12-Aug-23,C1159,2,567.56,Credit Card,Pending,Laptop,1135.12
+T0189,19-Aug-22,C047,10,252.64,PayPal,Completed,Smartphone,2526.4
+T0196,14-Sep-21,C382,751,207.4,Credit Card,Completed,Headphones,155757.4
+T0204,08-Feb-21,C4690,258,854.42,Credit Card,Pending,Headphones,220440.36
+T0210,08-Mar-22,C3762,8,148.63,Credit Card,Completed,Coffee Machine,1189.04
+T0214,24-Apr-21,C2442,8,594.82,Credit Card,Failed,Tablet,4758.56
+T0221,08-Mar-20,C1613,3,58.03,Credit Card,Failed,Coffee Machine,174.09
+T0225,18-Apr-23,C298,10,282.01,PayPal,Failed,Tablet,2820.1
+T0230,07-Jun-23,C1387,8,933.26,PayPal,Completed,Headphones,7466.08
+T0241,09-Dec-22,C2398,5,643.71,PayPal,Failed,Coffee Machine,3218.55
+T0248,10-Jul-24,C2496,431,242.13,PayPal,Failed,Headphones,104358.03
+T0250,22-Apr-23,C1453,535,559.02,Credit Card,Failed,Smartphone,299075.7
+T0251,17-Apr-23,C3631,212,873.74,Credit Card,Failed,Headphones,185232.88
+T0252,01-Mar-22,C4052,2,162.85,Credit Card,Completed,Laptop,325.7
+T0253,22-Mar-24,C1374,9,115.68,Cash,Completed,Laptop,1041.12
+T0254,14-Nov-21,C2859,165,115.37,Credit Card,Completed,Coffee Machine,19036.05
+T0255,12-Jan-21,C4435,9,878.33,Credit Card,Failed,Laptop,7904.97
+T0267,18-Jan-21,C4543,7,699.4,Cash,Completed,Coffee Machine,4895.8
+T0268,01-Dec-23,C2381,7,617.89,PayPal,Failed,Laptop,4325.23
+T0269,11-Aug-24,C3990,8,810.44,Credit Card,Completed,Coffee Machine,6483.52
+T0274,08-Feb-23,C2934,8,58.9,PayPal,Failed,Coffee Machine,471.2
+T0284,04-Oct-22,C1301,222,698.66,Cash,Pending,Laptop,155102.52
+T0292,09-Aug-24,C2023,980,233.9,Cash,Pending,Laptop,229222
+T0294,24-Jul-23,C1719,3,581.88,Credit Card,Completed,Laptop,1745.64
+T0298,28-Feb-24,C3386,794,353.77,PayPal,Pending,Tablet,280893.38
+T0299,26-Nov-20,C1664,3,132.95,Credit Card,Pending,Headphones,398.85
+T0303,28-Dec-20,C4785,1,631.36,Credit Card,Completed,Smartphone,631.36
+T0304,12-Apr-22,C1803,5,140.62,PayPal,Completed,Laptop,703.1
+T0313,30-Jun-21,C654,4,776.07,Cash,Failed,Coffee Machine,3104.28
+T0317,19-Sep-22,C4635,1,983.62,Credit Card,Completed,Smartphone,983.62
+T0319,14-Jan-20,C3479,410,424.92,PayPal,Completed,Headphones,174217.2
+T0328,09-Oct-24,C1878,989,448.09,Cash,Completed,Headphones,443161.01
+T0333,29-Dec-23,C2256,584,760.84,Credit Card,Pending,Laptop,444330.56
+T0337,02-Mar-23,C4233,118,959.18,Cash,Completed,Tablet,113183.24
+T0338,10-Apr-23,C4411,10,990.57,Cash,Pending,Coffee Machine,9905.7
+T0339,03-Aug-21,C3229,1,369.14,Cash,Completed,Coffee Machine,369.14
+T0346,14-Aug-23,C3763,8,842.95,Credit Card,Pending,Headphones,6743.6
+T0348,19-Dec-23,C967,8,458.31,PayPal,Completed,Smartphone,3666.48
+T0352,16-Oct-22,C2080,2,823,Cash,Completed,Tablet,1646
+T0355,26-Apr-21,C1559,5,742.9,PayPal,Failed,Tablet,3714.5
+T0358,26-Jan-22,C215,481,505.1,Cash,Completed,Headphones,242953.1
+T0359,29-Nov-22,C3357,726,243.71,PayPal,Pending,Headphones,176933.46
+T0373,07-Feb-20,C1963,7,505.84,Credit Card,Pending,Coffee Machine,3540.88
+T0383,18-Sep-20,C218,3,111.89,PayPal,Completed,Tablet,335.67
+T0385,06-Feb-20,C1925,171,355.31,PayPal,Pending,Headphones,60758.01
+T0386,13-Apr-23,C3257,10,587.76,PayPal,Completed,Smartphone,5877.6
+T0394,19-Sep-23,C2968,266,444.15,PayPal,Pending,Tablet,118143.9
+T0397,30-Aug-21,C2023,3,133.16,PayPal,Completed,Smartphone,399.48
+T0411,20-Aug-21,C842,2,398.52,Credit Card,Pending,Laptop,797.04
+T0423,20-Dec-21,C898,4,552.08,Credit Card,Pending,Headphones,2208.32
+T0431,10-Jan-24,C1515,701,877.26,Credit Card,Pending,Tablet,614959.26
+T0434,14-Sep-21,C4958,4,830.75,Credit Card,Completed,Tablet,3323
+T0441,28-Apr-21,C1822,598,175.66,Credit Card,Pending,Laptop,105044.68
+T0443,20-Sep-22,C1659,3,158.6,Cash,Completed,Coffee Machine,475.8
+T0448,12-Jan-24,C4227,1,828.79,Credit Card,Pending,Headphones,828.79
+T0449,18-Apr-24,C1428,908,664.37,Credit Card,Pending,Headphones,603247.96
+T0464,07-Jun-21,C1343,3,644.45,Credit Card,Pending,Headphones,1933.35
+T0466,27-Jul-23,C2554,9,641.49,PayPal,Pending,Headphones,5773.41
+T0468,02-Apr-22,C2171,4,632.65,PayPal,Completed,Coffee Machine,2530.6
+T0475,27-Aug-20,C3914,3,73.31,PayPal,Completed,Tablet,219.93
+T0478,26-Jun-24,C4896,178,124.31,Cash,Completed,Headphones,22127.18
+T0484,21-Mar-21,C2023,2,214.54,PayPal,Completed,Smartphone,429.08
+T0486,01-Jan-21,C1245,3,954.28,Cash,Completed,Laptop,2862.84
+T0489,02-Apr-21,C1507,567,534.75,PayPal,Completed,Smartphone,303203.25
+T0497,24-Feb-20,C3523,3,985.75,PayPal,Pending,Headphones,2957.25
+T0519,11-Jun-23,C2023,3,571.8,PayPal,Pending,Laptop,1715.4
+T0521,09-Jan-20,C745,10,145.83,PayPal,Pending,Coffee Machine,1458.3
+T0523,08-Sep-22,C063,4,298.16,Cash,Pending,Coffee Machine,1192.64
+T0524,09-Apr-21,C2023,849,500,PayPal,Completed,Headphones,424500
+T0525,09-Sep-24,C2309,8,104.36,PayPal,Failed,Smartphone,834.88
+T0526,11-Dec-24,C3889,3,901.39,PayPal,Failed,Coffee Machine,2704.17
+T0527,11-Jun-20,C4693,7,111.37,Cash,Failed,Headphones,779.59
+T0532,21-Jun-24,C979,8,163.12,PayPal,Pending,Smartphone,1304.96
+T0534,18-Apr-23,C2446,451,318.05,PayPal,Failed,Smartphone,143440.55
+T0536,26-Dec-23,C193,661,496.02,PayPal,Pending,Headphones,327869.22
+T0542,09-Nov-22,C2130,6,500.01,Credit Card,Failed,Laptop,3000.06
+T0543,13-Mar-20,C3429,7,100.19,Credit Card,Failed,Headphones,701.33
+T0551,20-Oct-24,C1351,7,677.9,PayPal,Completed,Coffee Machine,4745.3
+T0565,25-Nov-23,C577,777,740.84,PayPal,Failed,Headphones,575632.68
+T0576,21-Oct-20,C3653,487,462.56,Cash,Failed,Laptop,225266.72
+T0587,21-Mar-20,C4690,5,758.22,Credit Card,Failed,Headphones,3791.1
+T0588,03-Nov-20,C584,3,980.85,Credit Card,Completed,Tablet,2942.55
+T0596,25-May-20,C4981,980,930.04,Credit Card,Failed,Smartphone,911439.2
+T0601,24-Jul-20,C4698,3,436.73,Cash,Pending,Tablet,1310.19
+T0616,14-Jun-20,C2567,5,435.63,Cash,Pending,Tablet,2178.15
+T0621,11-Nov-22,C3537,313,221.1,Cash,Pending,Headphones,69204.3
+T0628,08-Nov-21,C3224,4,967.4,Credit Card,Completed,Tablet,3869.6
+T0632,13-Apr-20,C1982,638,362.29,Credit Card,Failed,Headphones,231141.02
+T0638,19-Jul-24,C3044,4,464.52,PayPal,Completed,Tablet,1858.08
+T0641,15-Jul-24,C2354,7,64.17,PayPal,Completed,Laptop,449.19
+T0642,17-Nov-20,C4965,1,378.96,Credit Card,Completed,Tablet,378.96
+T0643,09-Apr-21,C4347,4,841.3,Cash,Failed,Laptop,3365.2
+T0647,07-May-21,C2292,6,240.64,Cash,Completed,Laptop,1443.84
+T0664,12-Jul-21,C124,4,67.86,Cash,Pending,Smartphone,271.44
+T0670,10-Mar-20,C2551,5,889.43,Credit Card,Pending,Laptop,4447.15
+T0675,28-Jul-21,C2617,2,235.73,Credit Card,Completed,Laptop,471.46
+T0679,07-Jun-22,C1139,465,658.46,PayPal,Completed,Laptop,306183.9
+T0682,27-Sep-20,C3166,728,276.47,Cash,Pending,Headphones,201270.16
+T0688,21-Dec-21,C2605,10,164.98,Credit Card,Failed,Headphones,1649.8
+T0689,16-May-21,C2384,9,382.75,Cash,Failed,Coffee Machine,3444.75
+T0691,08-Oct-21,C1483,5,900.75,Cash,Completed,Headphones,4503.75
+T0695,10-Mar-23,C028,6,316.18,PayPal,Pending,Headphones,1897.08
+T0698,23-Jan-22,C1771,169,320.65,Credit Card,Completed,Tablet,54189.85
+T0701,04-Dec-22,C1296,5,200.84,PayPal,Completed,Headphones,1004.2
+T0708,10-Oct-23,C919,163,119.55,Cash,Completed,Tablet,19486.65
+T0713,20-Jan-22,C675,8,808.57,PayPal,Completed,Headphones,6468.56
+T0726,27-Oct-20,C2023,6,699.25,PayPal,Completed,Tablet,4195.5
+T0734,03-Mar-22,C3468,803,452.13,Credit Card,Completed,Tablet,363060.39
+T0735,15-Dec-24,C4246,8,350.64,Credit Card,Completed,Coffee Machine,2805.12
+T0736,21-Sep-24,C791,8,484.22,Credit Card,Failed,Tablet,3873.76
+T0738,13-May-20,C2824,4,348.36,PayPal,Completed,Laptop,1393.44
+T0744,01-May-20,C219,9,50.7,Credit Card,Completed,Tablet,456.3
+T0747,22-Jan-20,C4819,6,580.58,PayPal,Completed,Smartphone,3483.48
+T0749,03-Nov-23,C3051,1,532.78,Credit Card,Pending,Coffee Machine,532.78
+T0753,16-Mar-24,C1843,8,121.93,Cash,Pending,Smartphone,975.44
+T0763,20-Mar-21,C2880,3,626,Cash,Completed,Headphones,1878
+T0766,08-Sep-22,C2023,5,320.49,Credit Card,Completed,Headphones,1602.45
+T0767,06-Mar-21,C3584,6,666.01,PayPal,Pending,Headphones,3996.06
+T0778,15-Jan-21,C1794,10,365.73,Credit Card,Pending,Tablet,3657.3
+T0780,09-Jan-23,C3617,7,677.9,PayPal,Failed,Headphones,4745.3
+T0788,16-Jan-21,C4735,831,261.03,Cash,Failed,Tablet,216915.93
+T0798,08-Feb-22,C4215,3,528.77,Credit Card,Failed,Coffee Machine,1586.31
+T0807,10-Feb-23,C3438,10,188.12,Cash,Pending,Headphones,1881.2
+T0809,17-Jun-24,C092,279,456.24,Cash,Pending,Laptop,127290.96
+T0812,30-Aug-23,C2023,8,838.86,PayPal,Completed,Coffee Machine,6710.88
+T0815,03-Sep-21,C2164,407,385.57,Cash,Completed,Tablet,156926.99
+T0825,05-Jun-22,C2309,8,785.07,Credit Card,Pending,Coffee Machine,6280.56
+T0830,19-Oct-22,C4692,5,552.7,Cash,Pending,Coffee Machine,2763.5
+T0834,18-Mar-23,C3015,2,637.5,Credit Card,Completed,Tablet,1275
+T0838,03-May-24,C3095,6,291.62,Cash,Completed,Coffee Machine,1749.72
+T0839,22-Feb-24,C205,368,305.09,Credit Card,Failed,Smartphone,112273.12
+T0842,24-Aug-20,C3805,108,962.51,Credit Card,Completed,Coffee Machine,103951.08
+T0864,28-Dec-20,C3641,10,115.38,PayPal,Pending,Smartphone,1153.8
+T0867,09-Nov-24,C3206,536,890.64,PayPal,Completed,Smartphone,477383.04
+T0876,13-May-20,C1034,261,332.32,PayPal,Completed,Headphones,86735.52
+T0878,27-Sep-24,C4449,5,948.88,PayPal,Failed,Tablet,4744.4
+T0886,27-Jan-22,C4872,1,924.66,PayPal,Completed,Tablet,924.66
+T0887,13-Feb-22,C971,447,819.43,PayPal,Completed,Tablet,366285.21
+T0889,27-Jul-23,C3024,5,784.02,Credit Card,Completed,Smartphone,3920.1
+T0892,07-Oct-23,C1702,850,748.9,Cash,Pending,Tablet,636565
+T0899,23-Jun-22,C4865,622,427.27,PayPal,Failed,Coffee Machine,265761.94
+T0900,16-Dec-23,C1964,2,647.88,Cash,Completed,Headphones,1295.76
+T0909,13-Apr-23,C2257,10,296.4,Credit Card,Failed,Coffee Machine,2964
+T0911,23-Dec-23,C4610,4,494.05,Credit Card,Pending,Headphones,1976.2
+T0915,22-Apr-24,C2333,741,829.98,Credit Card,Pending,Laptop,615015.18
+T0919,05-Aug-24,C4978,7,115.48,PayPal,Pending,Smartphone,808.36
+T0923,22-Sep-20,C2065,5,838.47,Credit Card,Completed,Smartphone,4192.35
+T0924,29-Jan-25,C127,389,335.4,Credit Card,Completed,Headphones,130470.6
+T0928,18-Nov-22,C4418,5,369.71,Credit Card,Pending,Coffee Machine,1848.55
+T0930,14-Nov-20,C3596,6,806.24,Credit Card,Completed,Tablet,4837.44
+T0945,24-Sep-21,C2023,458,478.6,PayPal,Completed,Smartphone,219198.8
+T0954,03-Jun-22,C1930,866,421.51,Credit Card,Completed,Laptop,365027.66
+T0969,12-Jul-22,C200,8,992.16,PayPal,Completed,Smartphone,7937.28
+T0979,25-Aug-22,C465,6,584.19,PayPal,Completed,Headphones,3505.14
+T0980,24-Sep-22,C2023,9,795.71,Credit Card,Failed,Smartphone,7161.39
+T0006,26-Oct-21,C4241,598,525.38,PayPal,Completed,Smartphone,314177.24
+T0013,18-Mar-20,C1692,564,525.38,Cash,Completed,Smartphone,296314.32
+T0019,19-Feb-24,C4871,8,525.38,PayPal,Pending,Smartphone,4203.04
+T0024,03-Nov-23,C828,487,525.38,Cash,Pending,Coffee Machine,255860.06
+T0026,01-Jan-20,C1096,654,525.38,PayPal,Completed,Coffee Machine,343598.52
+T0030,16-Oct-21,C3058,5,525.38,PayPal,Failed,Headphones,2626.9
+T0032,05-Oct-23,C2023,7,525.38,Credit Card,Completed,Laptop,3677.66
+T0038,18-Jun-20,C2208,8,525.38,Credit Card,Failed,Laptop,4203.04
+T0041,20-Oct-23,C1693,865,525.38,Credit Card,Completed,Laptop,454453.7
+T0042,04-Aug-21,C4796,8,525.38,Credit Card,Failed,Coffee Machine,4203.04
+T0049,18-Jun-20,C4480,762,525.38,Credit Card,Completed,Laptop,400339.56
+T0071,15-Nov-22,C1381,9,525.38,Cash,Pending,Laptop,4728.42
+T0073,10-Apr-21,C1319,9,525.38,Cash,Pending,Headphones,4728.42
+T0074,16-Jan-25,C4509,7,525.38,PayPal,Pending,Laptop,3677.66
+T0107,24-Aug-22,C4233,2,525.38,Credit Card,Completed,Laptop,1050.76
+T0108,24-Dec-20,C4889,399,525.38,Credit Card,Completed,Smartphone,209626.62
+T0117,29-Mar-21,C4411,300,525.38,PayPal,Completed,Tablet,157614
+T0122,22-Aug-21,C4055,603,525.38,PayPal,Pending,Headphones,316804.14
+T0129,14-Nov-21,C1399,996,525.38,PayPal,Completed,Laptop,523278.48
+T0136,04-May-24,C544,788,525.38,PayPal,Completed,Tablet,413999.44
+T0146,14-Dec-22,C3320,8,525.38,PayPal,Pending,Smartphone,4203.04
+T0152,28-Apr-23,C3177,8,525.38,PayPal,Failed,Laptop,4203.04
+T0165,30-May-22,C316,599,525.38,PayPal,Pending,Coffee Machine,314702.62
+T0187,12-Apr-24,C2965,1,525.38,Cash,Pending,Smartphone,525.38
+T0197,08-Mar-21,C4862,821,525.38,Credit Card,Pending,Laptop,431336.98
+T0199,11-Mar-23,C3558,5,525.38,Credit Card,Pending,Coffee Machine,2626.9
+T0203,28-Aug-22,C4643,8,525.38,PayPal,Completed,Laptop,4203.04
+T0209,13-Mar-24,C1378,586,525.38,Cash,Completed,Coffee Machine,307872.68
+T0220,11-Oct-23,C3610,10,525.38,PayPal,Pending,Smartphone,5253.8
+T0228,03-Apr-22,C1613,7,525.38,PayPal,Completed,Tablet,3677.66
+T0235,31-Mar-20,C4657,162,525.38,Credit Card,Completed,Coffee Machine,85111.56
+T0237,23-Mar-21,C3835,8,525.38,Cash,Pending,Smartphone,4203.04
+T0242,01-Dec-23,C2286,8,525.38,PayPal,Completed,Coffee Machine,4203.04
+T0245,30-Jul-21,C1417,7,525.38,Cash,Failed,Tablet,3677.66
+T0278,28-Nov-20,C1298,319,525.38,PayPal,Completed,Coffee Machine,167596.22
+T0282,19-Jul-23,C1022,5,525.38,Credit Card,Completed,Laptop,2626.9
+T0302,17-Nov-20,C2108,2,525.38,PayPal,Completed,Headphones,1050.76
+T0311,08-Jun-22,C3494,936,525.38,Credit Card,Failed,Coffee Machine,491755.68
+T0323,02-Nov-24,C2361,2,525.38,Credit Card,Pending,Headphones,1050.76
+T0351,03-Sep-21,C3070,3,525.38,Credit Card,Pending,Smartphone,1576.14
+T0370,21-Sep-21,C2351,5,525.38,Credit Card,Completed,Headphones,2626.9
+T0374,23-Oct-23,C1322,8,525.38,Credit Card,Completed,Smartphone,4203.04
+T0391,09-Jul-21,C343,9,525.38,Cash,Pending,Laptop,4728.42
+T0395,13-Mar-20,C4592,223,525.38,Cash,Completed,Laptop,117159.74
+T0403,08-Dec-21,C3011,6,525.38,Cash,Pending,Headphones,3152.28
+T0408,08-Mar-22,C2342,199,525.38,Credit Card,Completed,Smartphone,104550.62
+T0410,24-Dec-20,C3413,253,525.38,PayPal,Completed,Coffee Machine,132921.14
+T0421,21-Jul-23,C4963,4,525.38,Cash,Pending,Headphones,2101.52
+T0426,25-Jul-24,C1385,8,525.38,PayPal,Completed,Tablet,4203.04
+T0436,24-Aug-22,C573,583,525.38,PayPal,Failed,Headphones,306296.54
+T0458,02-Jun-20,C1744,8,525.38,Cash,Completed,Laptop,4203.04
+T0500,23-Jan-20,C1891,5,525.38,PayPal,Failed,Smartphone,2626.9
+T0506,26-Dec-20,C2023,10,525.38,PayPal,Pending,Smartphone,5253.8
+T0508,27-Apr-21,C4416,578,525.38,Credit Card,Completed,Headphones,303669.64
+T0531,18-Apr-22,C090,8,525.38,Credit Card,Completed,Headphones,4203.04
+T0569,24-Jul-24,C4392,659,525.38,PayPal,Completed,Headphones,346225.42
+T0579,11-Oct-20,C4392,7,525.38,Cash,Completed,Coffee Machine,3677.66
+T0581,21-Dec-23,C4091,3,525.38,Credit Card,Completed,Smartphone,1576.14
+T0590,17-Jul-21,C3832,9,525.38,Credit Card,Failed,Smartphone,4728.42
+T0595,25-Jul-24,C913,10,525.38,Credit Card,Completed,Headphones,5253.8
+T0603,17-Oct-22,C4083,5,525.38,PayPal,Failed,Smartphone,2626.9
+T0605,02-Dec-20,C4548,1,525.38,Cash,Failed,Tablet,525.38
+T0612,21-Jan-24,C4847,5,525.38,PayPal,Completed,Laptop,2626.9
+T0613,23-Jan-20,C2647,6,525.38,PayPal,Completed,Smartphone,3152.28
+T0622,24-Jun-23,C4001,6,525.38,PayPal,Completed,Laptop,3152.28
+T0646,26-May-23,C020,9,525.38,Cash,Failed,Headphones,4728.42
+T0661,22-Jul-23,C3292,354,525.38,Credit Card,Pending,Coffee Machine,185984.52
+T0677,28-Sep-24,C018,995,525.38,Credit Card,Pending,Laptop,522753.1
+T0694,22-Nov-24,C3375,3,525.38,Cash,Failed,Smartphone,1576.14
+T0721,14-Oct-23,C1241,10,525.38,PayPal,Completed,Tablet,5253.8
+T0727,12-Jul-24,C396,1,525.38,Credit Card,Pending,Headphones,525.38
+T0728,10-Feb-22,C718,3,525.38,PayPal,Completed,Coffee Machine,1576.14
+T0730,13-May-23,C2468,10,525.38,PayPal,Completed,Tablet,5253.8
+T0745,06-Feb-22,C4787,917,525.38,PayPal,Pending,Laptop,481773.46
+T0773,02-Jan-21,C2637,6,525.38,Credit Card,Pending,Tablet,3152.28
+T0781,03-Mar-22,C3082,8,525.38,PayPal,Failed,Tablet,4203.04
+T0804,29-Mar-24,C2952,7,525.38,Credit Card,Pending,Smartphone,3677.66
+T0806,18-May-23,C4569,3,525.38,PayPal,Completed,Coffee Machine,1576.14
+T0814,11-Dec-21,C745,8,525.38,PayPal,Completed,Headphones,4203.04
+T0827,16-Jul-22,C3020,558,525.38,Cash,Failed,Laptop,293162.04
+T0831,19-Sep-21,C234,711,525.38,PayPal,Pending,Tablet,373545.18
+T0861,15-Apr-21,C4903,6,525.38,PayPal,Pending,Tablet,3152.28
+T0870,04-Aug-22,C1895,558,525.38,Credit Card,Completed,Tablet,293162.04
+T0879,12-Dec-24,C1064,901,525.38,PayPal,Failed,Tablet,473367.38
+T0883,11-Aug-24,C4474,2,525.38,Credit Card,Completed,Smartphone,1050.76
+T0884,24-Aug-24,C2042,2,525.38,PayPal,Completed,Headphones,1050.76
+T0893,19-Jul-20,C4227,773,525.38,Credit Card,Completed,Coffee Machine,406118.74
+T0896,19-Jul-24,C2603,177,525.38,Credit Card,Pending,Tablet,92992.26
+T0897,10-Dec-21,C314,659,525.38,PayPal,Pending,Headphones,346225.42
+T0905,04-Mar-23,C1301,960,525.38,Cash,Failed,Smartphone,504364.8
+T0906,16-Mar-21,C2881,2,525.38,Cash,Failed,Laptop,1050.76
+T0910,07-Feb-20,C2757,2,525.38,Credit Card,Pending,Headphones,1050.76
+T0916,28-Sep-24,C4449,9,525.38,PayPal,Completed,Coffee Machine,4728.42
+T0922,09-Sep-24,C4518,7,525.38,Credit Card,Completed,Tablet,3677.66
+T0925,15-Jul-22,C4359,10,525.38,PayPal,Completed,Tablet,5253.8
+T0932,16-Apr-23,C4811,1,525.38,PayPal,Pending,Smartphone,525.38
+T0935,20-Apr-22,C1227,4,525.38,Credit Card,Failed,Tablet,2101.52
+T0937,24-May-23,C1466,8,525.38,Credit Card,Failed,Tablet,4203.04
+T0942,17-Apr-24,C4180,602,525.38,PayPal,Pending,Laptop,316278.76
+T0947,10-Sep-22,C2432,270,525.38,Cash,Completed,Headphones,141852.6
+T0949,05-Nov-22,C2523,1,525.38,PayPal,Completed,Headphones,525.38
+T0955,14-May-21,C2023,1,525.38,Cash,Pending,Coffee Machine,525.38
+T0967,24-Jan-24,C4258,10,525.38,Cash,Pending,Tablet,5253.8
+T0976,30-Sep-24,C3523,3,525.38,PayPal,Completed,Coffee Machine,1576.14
